@@ -1,0 +1,123 @@
+
+body{
+  background-color: aqua;
+  width:100vw;
+  height:100vh;
+  margin:0px;
+  padding:0px;
+  display:flex;
+  justify-content:center;
+  align-items: center;
+
+}
+.container{
+width:350px;
+padding:20px;
+background-color: white;
+border-radius: 5px;
+box-shadow: 0 4px 8px rgb(197, 51, 51);
+}
+.input-container{
+width:100%;
+display: flex;
+border: 2px solid rgb(14, 81, 90);
+border-radius: 5px;
+overflow: hidden;
+}
+.city-input{
+  flex:1;
+  height:30px;
+  border:none;
+  font-size:16px;
+  outline:none;
+  padding:10px;
+}
+.search-icon {
+padding:10px;
+height:30px;
+cursor: pointer;
+}
+.image{
+  text-align: center;
+  height:150px;
+  margin-top: 5px;
+  margin-bottom: 0px;;
+}
+.temp,
+.location,
+.country{
+font-size: 16px;
+margin-top: 2px;
+text-transform: uppercase;
+text-align: center;
+}
+.temp{
+  font-weight: 500;
+}
+.location{
+  color: rgb(241, 241, 8);
+  font-weight: 400;
+  font-size: 43px;
+}
+.country{
+  font-size: 16px;
+  color:rgb(12, 12, 11);
+  font-weight: 500;
+}
+.card{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+  text-align: center;
+  margin-top: 2px;
+}
+.card div{
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ padding: 10px;
+
+}
+.card div span{
+  font-size: 14px;
+}
+.humidity-percent,
+.wind-percent,
+.card div span:nth-child(2){
+  font-size: 18px;
+  font-weight: bold;
+  color:#666666;
+  padding-top:5px;
+}
+.data-container{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.element{
+  text-align: center;;
+}
+.text{
+  font-size: 15px;
+  color: #888;
+}
+.copy-right{
+  text-align: center;
+  color:#888;
+  font-size:12px;
+}
+.copy-right span{
+  color:#333;
+}
+.city-not-found,
+.loading-message,
+.Error-message{
+  margin-top:10px;
+  color:#666666;
+  text-align: center;
+  font-weight: 400;
+  font-size: 25px;
+
+}
